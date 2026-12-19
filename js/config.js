@@ -14,7 +14,7 @@ window.APP_CONFIG = {
   // Dosya yoksa uygulama dahili zil sesini çalar.
   ezanUrl: "./assets/ezan.mp3",
   adsense: {
-    client: "", // örnek: "ca-pub-1234567890123456"
+    client: "ca-pub-4588252957133920",
     // Reklamlar yalnızca sayfa sonlarında, içeriği kesmeyecek şekilde yerleştirilmiştir.
     // Aynı anda yalnızca görünen sayfanın reklamı yüklenir.
     slots: {
